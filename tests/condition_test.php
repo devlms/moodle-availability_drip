@@ -16,6 +16,7 @@
 
 namespace availability_drip;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\availability_drip\condition::class)]
 /**
  * Tests for the days since enrolment condition.
  *

@@ -30,7 +30,7 @@ use core_availability\info;
  */
 class condition extends \core_availability\condition {
     /** @var int Largest number of days allowed (ten years). */
-    const MAX_DAYS = 3650;
+    public const MAX_DAYS = 3650;
 
     /** @var int Days after enrolment. */
     protected $days;
